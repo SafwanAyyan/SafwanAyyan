@@ -7,11 +7,10 @@
 
 - 🌱 I’m currently learning **MERN Stack**
 
-- 👨‍💻 All of my projects are available at [https://safwanayyan.tech](https://safwanayyan.tech)
 
 - 💬 Ask me about **React,Typescript and JS**
 
-- 📫 How to reach me **safwanayyan02@gmail.com**
+- 📫 How to reach me **safwan.ayyan.2011@gmail.com**
 
 - ⚡ Fun fact **I am trying to learn Database.**
 
